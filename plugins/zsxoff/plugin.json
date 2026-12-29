@@ -9,8 +9,5 @@
   },
   "repository": "https://github.com/zsxoff/agent-plugins",
   "license": "MIT",
-  "keywords": [
-    "explorer",
-    "markdown"
-  ]
+  "keywords": ["explorer", "go", "golang", "markdown"]
 }
