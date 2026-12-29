@@ -24,6 +24,7 @@ Check for configs in the file's or parent directories:
 - Lint and format with `markdownlint-cli2`, run from the config directory (or use `--config`) so config and ignores apply.
 - Run `markdownlint-cli2 --fix` first, manually fix the rest, and re-lint until clean.
 - Review the diff after `--fix` to avoid unrelated reformatting.
+- Once config is checked, edit and lint without unnecessary pauses.
 
 ## Required tools
 
