@@ -1,6 +1,6 @@
 # agent-plugins
 
-[![Latest tag](https://img.shields.io/badge/dynamic/json?label=Latest%20Tag&query=$[0].name&url=https://api.github.com/repos/zsxoff/agent-plugins/tags&style=flat-square)](https://github.com/zsxoff/agent-plugins/tags)
+[![Latest tag](https://img.shields.io/badge/dynamic/json?label=Latest%20tag&query=$.version&url=https://raw.githubusercontent.com/zsxoff/agent-plugins/main/plugins/zsxoff/plugin.json&style=flat-square)](https://github.com/zsxoff/agent-plugins/tags)
 
 Based on [Agent Plugins](https://agent-plugins.org/).
 
