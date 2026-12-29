@@ -1,6 +1,6 @@
 ---
 name: efficiency
-description: Evaluate current task efficiency: tools, time/token sinks, speed, and token savings. Use on recurring inefficiency or manually.
+description: "Evaluate current task efficiency: tools, time/token sinks, speed, and token savings. Use on recurring inefficiency or manually."
 ---
 
 # efficiency
