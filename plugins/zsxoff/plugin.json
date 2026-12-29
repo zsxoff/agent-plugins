@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "zsxoff",
   "description": "zsxoff's skills for daily development.",
-  "version": "0.0.1",
+  "version": "0.0.0",
   "author": {
     "name": "Konstantin Dobratulin",
     "url": "https://github.com/zsxoff"
