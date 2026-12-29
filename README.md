@@ -15,6 +15,17 @@ Run the following slash commands in Kimi Code. Replace `main` with a branch name
 /reload
 ```
 
+### Codex
+
+Run the following commands in your terminal to add the marketplace and install the plugin:
+
+```bash
+codex plugin marketplace add zsxoff/agent-plugins
+codex plugin add zsxoff@zsxoff-plugins
+```
+
+Start a new Codex session after installation so bundled skills are loaded. You can also browse and manage the plugin with `/plugins` inside Codex.
+
 ## For developers
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for local installation and testing instructions.

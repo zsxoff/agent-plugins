@@ -1,0 +1,23 @@
+{
+  "name": "zsxoff-plugins",
+  "version": "0.0.1",
+  "interface": {
+    "displayName": "zsxoff plugins"
+  },
+  "plugins": [
+    {
+      "name": "zsxoff",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zsxoff/agent-plugins",
+        "path": "./plugins/zsxoff",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

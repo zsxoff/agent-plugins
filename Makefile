@@ -1,4 +1,4 @@
-MANIFESTS ?= plugins/zsxoff/plugin.json plugins/zsxoff/kimi.plugin.json
+MANIFESTS ?= plugins/zsxoff/plugin.json plugins/zsxoff/kimi.plugin.json .agents/plugins/marketplace.json
 
 .PHONY: version
 version:
