@@ -1,0 +1,13 @@
+{
+  "name": "zsxoff-agent-plugins",
+  "version": "0.0.2",
+  "private": true,
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./plugins/zsxoff/skills"
+    ]
+  }
+}
