@@ -19,6 +19,8 @@ Choose the right tool per task and format. Run targeted, non-interactive command
 
 - Prefer specialized CLI tools over generic pipelines when more accurate or concise.
 - Respect `.gitignore` unless ignored files are relevant.
+- Scope searches to the target repo unless broader results are needed.
+- Resolve uncertain paths before reading; read only relevant files and stop once evidence suffices.
 - Avoid interactive tools and unbounded dumps; never modify files unless explicitly requested.
 
 ## Tool selection
