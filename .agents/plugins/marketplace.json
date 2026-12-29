@@ -1,6 +1,6 @@
 {
   "name": "zsxoff-plugins",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "interface": {
     "displayName": "zsxoff plugins"
   },
