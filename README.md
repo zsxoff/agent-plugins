@@ -1,8 +1,6 @@
 # agent-plugins
 
-[![Latest tag](https://img.shields.io/badge/dynamic/json?label=Latest%20tag&query=$.version&url=https://raw.githubusercontent.com/zsxoff/agent-plugins/main/plugins/zsxoff/plugin.json&style=flat-square)](https://github.com/zsxoff/agent-plugins/tags)
-
-Based on [Agent Plugins](https://agent-plugins.org/).
+[![Latest tag](https://img.shields.io/badge/dynamic/json?label=Latest%20tag&query=$.version&url=https://raw.githubusercontent.com/zsxoff/agent-plugins/main/plugins/zsxoff/plugin.json&style=flat-square)](https://github.com/zsxoff/agent-plugins/tags) [![Agent Plugins](https://img.shields.io/badge/Agent%20Plugins-supported-brightgreen?style=flat-square)](https://agent-plugins.org/) [![Kimi Code](https://img.shields.io/badge/Kimi%20Code-supported-brightgreen?style=flat-square)](https://github.com/zsxoff/agent-plugins#kimi-code) [![Codex](https://img.shields.io/badge/Codex-supported-brightgreen?style=flat-square)](https://github.com/zsxoff/agent-plugins#codex)
 
 ## Installation
 
