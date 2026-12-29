@@ -1,6 +1,23 @@
 # agent-plugins
 
+[![Latest tag](https://img.shields.io/github/v/tag/zsxoff/agent-plugins?label=Version&style=flat-square)](https://github.com/zsxoff/agent-plugins/tags)
+
 Based on [Agent Plugins](https://agent-plugins.org/).
+
+## Installation
+
+### Kimi Code
+
+Run the following slash commands in Kimi Code. Replace `main` with a branch name, tag, or commit SHA to pin a specific version:
+
+```text
+/plugins install https://github.com/zsxoff/agent-plugins/tree/main/plugins/zsxoff
+/reload
+```
+
+## For developers
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local installation and testing instructions.
 
 ## License
 
